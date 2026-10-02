@@ -2,7 +2,7 @@
 
 Working notes and answers for the Mission-Bound Authorization family of Internet-Drafts.
 
-- **[FAQ: Intent, Authority, and Enforcement](FAQ)** — how a Mission's intent becomes enforceable authority, what processes it, how it maps to the P*P model, and what exists today.
+- **[FAQ: Intent, Authority, and Enforcement](FAQ)** — how a Mission's intent becomes enforceable authority, what processes it, how it maps to the P*P model, what exists today, and where an LLM judge can sit in approval.
 - **[Editor's Copies](https://mcguinness.github.io/mission-bound-authorization/)** — the current drafts.
 - **[Mission Handbook](https://notes.karlmcguinness.com/mission-handbook/)** — the narrative companion: the why before the wire.
 
